@@ -1,2 +1,2 @@
-# Gentleman-Gooming-Studio
+# Gentlemen-Grooming-Studio
 Website for gentlemen Grooming
