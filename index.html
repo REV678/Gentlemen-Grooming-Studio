@@ -35,7 +35,7 @@
 (()=>{
  const frame=document.getElementById('booking-frame'), title=document.getElementById('booking-service-title');
  const route=document.getElementById('booking-route');
- function book(slug,name){title.textContent=name; frame.src='https://cal.com/gentlemen-grooming-studio/'+encodeURIComponent(slug); route.click();}
+ function book(slug,name){title.textContent=name; frame.src='https://cal.com/gentlemen-grooming-studio/'+encodeURIComponent(slug)+'?cal.tz=Africa%2FJohannesburg'; route.click();}
  document.querySelectorAll('a[data-booking-service],a[href="https://cal.com/gentlemen-grooming-studio/standard-cut"]:not(#open-booking-link)').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const slug=a.dataset.bookingService||'standard-cut';const h=a.querySelector('h3');book(slug,h?h.textContent:'Standard Cut')}));
  if(location.hash==='#appointment')book('standard-cut','Standard Cut');
 })();
